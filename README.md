@@ -37,7 +37,7 @@ measures.
 | `scripts/clean_online_retail.py` | The cleaning pipeline; prints every number in the report and writes the cleaned CSV |
 | `scripts/make_charts.py` | Draws the two charts |
 | `README.md` | This file |
-| `online_retail_clean.csv` | Not in the repo: the cleaned sales table (522,504 rows, 9 columns), written by the pipeline into the folder you run it from |
+| `Data_Quality_Online_Retail.ipynb` | Final notebook covering Tasks 1-9 || `online_retail_clean.csv` | Not in the repo: the cleaned sales table (522,504 rows, 9 columns), written by the pipeline into the folder you run it from |
 
 ## Tools
 
