@@ -1,0 +1,9 @@
+# Versions recorded in the project report
+pandas==2.3.3
+matplotlib==3.10.9
+
+# Directly imported by the chart script
+numpy
+
+# Excel reader used for Online Retail.xlsx
+openpyxl
